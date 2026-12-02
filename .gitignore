@@ -1,0 +1,10 @@
+/build/
+/dist/
+/release/
+/download/
+/config.ini
+/download_log.txt
+*.exe
+__pycache__/
+.venv/
+.idea/
